@@ -123,7 +123,7 @@ The built jar is at build/libs/libtorrent4j-android-arm64-2.1.0-39.jar (or simil
 
 License
 
-Spore is licensed under the MIT License. See LICENSE.
+Spore is licensed under the Spore Source-Available Licence 1.0. See LICENSE and LICENSING.md (copies obtained earlier under the previously stated MIT License retain MIT rights).
 
 Bundled libtorrent4j native library is BSD-3-Clause, copyright Arvid Norberg and contributors.
 
@@ -146,3 +146,15 @@ Ktor by JetBrains
 Cob Player by SimoesCTT
 
 rssparser by Marco Gomiero
+
+## Install
+
+- **APK from Releases:** download the APK attached to a release on the
+  [Releases page](../../releases) and open it on your Android device
+  (allow installation from your browser/file manager when prompted).
+  CI-built APKs are unsigned (release build) or debug-signed (fallback) —
+  no signing key is stored in CI — so sign with your own key before
+  redistributing if needed.
+- **Build from source:** requires JDK 17 and the Android SDK; run
+  `./gradlew assembleDebug` (or `gradle assembleDebug` if no wrapper is
+  present) and install `app/build/outputs/apk/debug/app-debug.apk`.
