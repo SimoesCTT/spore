@@ -1,3 +1,9 @@
+
+<!-- payhip-funnel -->
+> **▶ Get SPORE ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/JeA42?utm_source=github&utm_medium=readme&utm_campaign=spore) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 Spore
 
 A free, ad-free, no-tracking Android torrent client. Built for 2026. Open source, no accounts, no telemetry.
